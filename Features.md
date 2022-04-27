@@ -1,0 +1,12 @@
+- [x] Rails API 7 (with Docker integration)
+- [x] PostgreSQL local database & settings
+- [ ] React Frontend (with Docker integration)
+- [ ] Support for JWT Token Authentication & Authorization
+- [ ] Support for OAuth2 Authentication
+- [ ] Client API code generation based on OpenAPI 3.0 schema definition 
+- [ ] Rails-side test implementation (unit & controller) 
+- [ ] SonarCloud property/settings file
+- [ ] Add annotation gem (make it optional)
+- [ ] Add parameters validation gem (make it optional)
+- [ ] Code coverage with SonarCloud
+- [ ] Add delight to the experience when all tasks are complete :tada:
