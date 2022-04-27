@@ -4,7 +4,7 @@
 - [ ] Support for JWT Token Authentication & Authorization
 - [ ] Support for OAuth2 Authentication
 - [ ] Client API code generation based on OpenAPI 3.0 schema definition 
-- [ ] Rails-side test implementation (unit & controller) 
+- [ ] [Rails-side test implementation (unit & controller)](https://github.com/tonystrawberry/rails7-react-openapi-template/pull/1)
 - [ ] SonarCloud property/settings file
 - [ ] Add annotation gem (make it optional)
 - [ ] Add parameters validation gem (make it optional)
